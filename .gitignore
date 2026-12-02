@@ -1,0 +1,8 @@
+# Personal photo embeds — never commit
+my-portrait.js
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.gif
+!tools/**
